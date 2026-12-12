@@ -1,0 +1,2 @@
+GET http://localhost:5179/
+Accept: application/json
